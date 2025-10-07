@@ -35,7 +35,7 @@ Ce projet est une application PHP permettant de gérer le recensement d'une popu
 - [Composer](https://getcomposer.org/)
 
 ## Auteur
-- Graciace229
+- Déo Graciace OGA
 
 ## Licence
 Ce projet est sous licence MIT.
