@@ -1,0 +1,13 @@
+CREATE TABLE utilisateurs (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    nom VARCHAR(255) NOT NULL,
+    prenoms VARCHAR(255) NOT NULL,
+    sexe ENUM('Homme', 'Femme', 'Autre') NOT NULL,
+    adresse VARCHAR(255),
+    date_naissance DATE,
+    lieu_naissance VARCHAR(255),
+    telephone VARCHAR(20),
+    whatsapp VARCHAR(20),
+    message TEXT,
+    date_envoi TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
