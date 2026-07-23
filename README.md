@@ -27,10 +27,6 @@ Ce système facilite l'enregistrement, la consultation, la modification et l'ana
 - **Frontend** : HTML5, CSS3, JavaScript, Bootstrap 5
 - **Autres** : jQuery (optionnel)
 
-## 📸 Captures d'écran
-
-*(Ajoute ici 3-4 captures d'écran de ton application : page d'accueil, formulaire, tableau de bord...)*
-
 ## 🚀 Installation et utilisation
 
 1. Clone le repository :
