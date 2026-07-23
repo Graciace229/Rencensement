@@ -13,22 +13,60 @@ Ce système facilite l'enregistrement, la consultation, la modification et l'ana
 
 ## ✨ Fonctionnalités principales
 
-- **Gestion complète des personnes** : Ajout, modification, suppression
-- **Recherche avancée** avec filtres
-- **Tableau de bord statistique** (nombre d'habitants, répartition par âge, sexe, etc.)
-- **Export des données** (CSV ou PDF)
-- **Interface responsive** adaptée aux ordinateurs et tablettes
-- **Authentification** des utilisateurs
+- Gestion complète des personnes (ajout, modification, suppression)
+- Recherche avancée avec filtres
+- Tableau de bord statistique
+- Export des données (CSV ou PDF)
+- Authentification des utilisateurs
+- Interface responsive
 
 ## 🛠️ Technologies utilisées
 
 - **Backend** : PHP 8
 - **Base de données** : MySQL / SQLite
 - **Frontend** : HTML5, CSS3, JavaScript, Bootstrap 5
-- **Autres** : jQuery (optionnel)
 
-## 🚀 Installation et utilisation
+---
+
+## 🚀 Installation
 
 1. Clone le repository :
    ```bash
    git clone https://github.com/Graciace229/Recensement.git
+   cd Recensement
+   ```
+
+2. **Importe la base de données** (fichier SQL fourni dans le dossier `database/` ou à la racine)
+
+3. **Configure la connexion à la base de données** (`config.php` ou `.env`)
+
+4. Lance ton serveur local (XAMPP, WAMP, Laragon...)
+
+5. Accède à l'application via `http://localhost/Recensement`
+
+---
+
+## 📂 Structure du projet
+
+```
+Recensement/
+├── assets/          # CSS, JS, images
+├── config/          # Configuration BDD
+├── includes/        # Fichiers inclus
+├── pages/           # Différentes pages
+├── uploads/         # Fichiers uploadés
+├── database/        # Fichiers SQL
+└── index.php
+```
+
+---
+
+## 👤 Auteur
+
+**Déo Graciace Tooké OGA**  
+IT Systems Engineer • Full Stack Developer • Network & Cybersecurity Enthusiast
+
+---
+
+**⭐ Si ce projet vous plaît, n'hésitez pas à le mettre en favori !**
+```
