@@ -1,27 +1,3 @@
-**Non, la structure que j’ai mise n’est pas exacte.**
-
-J’ai regardé ton repo en direct :  
-**https://github.com/Graciace229/Recensement**
-
-### Structure réelle actuelle :
-
-Les fichiers sont presque tous **à la racine** :
-- `index.php`
-- `etape2.php`
-- `etape3.php`
-- `recensement.db` (base de données SQLite)
-- `composer.json` + `composer.lock`
-- `vendor/` (dossier Composer)
-- `access.txt`
-- `README.md`
-
-Il n’y a **pas** de dossiers `assets/`, `config/`, `includes/`, `pages/`, `uploads/`, etc.
-
----
-
-### Version corrigée du README (adaptée à ta vraie structure) :
-
-```markdown
 <div align="center">
   <h1>🗳️ Système de Gestion de Recensement</h1>
   <h3>Application web pour la gestion du recensement d'une population</h3>
