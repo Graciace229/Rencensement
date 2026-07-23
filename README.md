@@ -1,3 +1,27 @@
+**Non, la structure que j’ai mise n’est pas exacte.**
+
+J’ai regardé ton repo en direct :  
+**https://github.com/Graciace229/Recensement**
+
+### Structure réelle actuelle :
+
+Les fichiers sont presque tous **à la racine** :
+- `index.php`
+- `etape2.php`
+- `etape3.php`
+- `recensement.db` (base de données SQLite)
+- `composer.json` + `composer.lock`
+- `vendor/` (dossier Composer)
+- `access.txt`
+- `README.md`
+
+Il n’y a **pas** de dossiers `assets/`, `config/`, `includes/`, `pages/`, `uploads/`, etc.
+
+---
+
+### Version corrigée du README (adaptée à ta vraie structure) :
+
+```markdown
 <div align="center">
   <h1>🗳️ Système de Gestion de Recensement</h1>
   <h3>Application web pour la gestion du recensement d'une population</h3>
@@ -7,24 +31,21 @@
 
 ## 📋 À propos du projet
 
-Application web complète développée en PHP permettant de gérer efficacement le recensement d'une population. 
+Application web développée en PHP permettant de gérer le recensement d'une population.  
+Elle permet l’enregistrement progressif des données à travers plusieurs étapes.
 
-Ce système facilite l'enregistrement, la consultation, la modification et l'analyse des données de recensement.
+## ✨ Fonctionnalités
 
-## ✨ Fonctionnalités principales
-
-- Gestion complète des personnes (ajout, modification, suppression)
-- Recherche avancée avec filtres
-- Tableau de bord statistique
-- Export des données (CSV ou PDF)
-- Authentification des utilisateurs
-- Interface responsive
+- Enregistrement des informations personnelles
+- Gestion en plusieurs étapes (`etape2.php`, `etape3.php`, etc.)
+- Stockage des données dans SQLite
+- Interface simple et fonctionnelle
 
 ## 🛠️ Technologies utilisées
 
 - **Backend** : PHP 8
-- **Base de données** : MySQL / SQLite
-- **Frontend** : HTML5, CSS3, JavaScript, Bootstrap 5
+- **Base de données** : SQLite (`recensement.db`)
+- **Gestion des dépendances** : Composer
 
 ---
 
@@ -36,27 +57,31 @@ Ce système facilite l'enregistrement, la consultation, la modification et l'ana
    cd Recensement
    ```
 
-2. **Importe la base de données** (fichier SQL fourni dans le dossier `database/` ou à la racine)
+2. Installe les dépendances Composer (si nécessaire) :
+   ```bash
+   composer install
+   ```
 
-3. **Configure la connexion à la base de données** (`config.php` ou `.env`)
+3. **Importe / utilise** la base de données (`recensement.db` est déjà présente)
 
 4. Lance ton serveur local (XAMPP, WAMP, Laragon...)
 
-5. Accède à l'application via `http://localhost/Recensement`
+5. Accède à l’application via `http://localhost/Recensement`
 
 ---
 
-## 📂 Structure du projet
+## 📂 Structure principale
 
 ```
 Recensement/
-├── assets/          # CSS, JS, images
-├── config/          # Configuration BDD
-├── includes/        # Fichiers inclus
-├── pages/           # Différentes pages
-├── uploads/         # Fichiers uploadés
-├── database/        # Fichiers SQL
-└── index.php
+├── index.php
+├── etape2.php
+├── etape3.php
+├── recensement.db          # Base de données SQLite
+├── composer.json
+├── composer.lock
+├── vendor/                 # Dépendances Composer
+└── access.txt
 ```
 
 ---
@@ -68,5 +93,5 @@ IT Systems Engineer • Full Stack Developer • Network & Cybersecurity Enthusi
 
 ---
 
-**⭐ Si ce projet vous plaît, n'hésitez pas à le mettre en favori !**
+**⭐ N’hésite pas à mettre ce projet en favori si tu le trouves utile !**
 ```
